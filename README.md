@@ -26,4 +26,3 @@ This repository contains the scripts and configuration for streaming data from P
 ## Usage
 
 Run the Spark streaming job on Databricks to continuously ingest records from the Kafka topic into Delta tables. </supplemental_material/>
-Keep in mind that I'm an assistant powered by AI and may make mistakes. Always verify important details.
